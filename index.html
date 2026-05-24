@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Contact Book</h1>
+      <p>Store, search, and manage your contacts.</p>
+    </header>
+
+    <section class="card form-card">
+      <h2>Add New Contact</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter name" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email <span class="optional">(optional)</span></label>
+          <input type="email" id="email" name="email" placeholder="Enter email" />
+        </div>
+        <div class="form-group checkbox-group">
+          <label class="checkbox-label" for="favorite">
+            <input type="checkbox" id="favorite" name="favorite" />
+            Mark as favorite
+          </label>
+        </div>
+        <button type="submit" class="btn">Add Contact</button>
+      </form>
+    </section>
+
+    <section class="card search-card">
+      <div class="search-header">
+        <h2>Contacts</h2>
+        <input type="search" id="search" placeholder="Search by name" />
+      </div>
+      <div id="contact-count" class="contact-count"></div>
+      <div id="contacts-list" class="contacts-list"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
